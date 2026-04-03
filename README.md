@@ -1,36 +1,90 @@
-# IIT_Roorkee-Research-Internship-
-SUMO-based traffic simulation and roundabout capacity analysis using Genetic Algorithm calibration and linear regression sensitivity (IIT Roorkee Internship).
+# 🚦 SUMO-Based Roundabout Capacity Analysis & Calibration  
+### 📌 IIT Roorkee Research Internship Project
 
-# 🚦 SUMO-Based Roundabout Capacity Analysis & Calibration
+This project was developed during my research internship at **IIT Roorkee (SUMO SafeTRIP Lab)**. It focuses on simulating real-world traffic conditions at a roundabout and improving simulation accuracy using optimization and machine learning techniques.
 
-This project was developed during my internship at IIT Roorkee.
+---
 
 ## 🔍 Overview
-This project focuses on:
-- Traffic simulation using SUMO
-- Calibration of Wiedemann-99 parameters using Genetic Algorithm
-- Sensitivity analysis using Linear Regression
-- Roundabout capacity estimation using IRC formula
+
+Urban traffic congestion is a major challenge, especially at intersections like roundabouts. This project aims to:
+
+- Simulate realistic traffic flow using SUMO
+- Calibrate car-following behavior (Wiedemann-99 model)
+- Analyze how different parameters impact traffic performance
+- Estimate roundabout capacity using standard IRC formulas
+
+---
+
+## 🎯 Objectives
+
+- Perform realistic traffic simulation using SUMO
+- Optimize driver behavior parameters using Genetic Algorithm (GA)
+- Conduct sensitivity analysis using Linear Regression
+- Compare simulated capacity with IRC-based theoretical capacity
+
+---
 
 ## ⚙️ Tech Stack
-- Python
-- SUMO (Simulation of Urban Mobility)
-- TraCI API
-- DEAP (Genetic Algorithm)
-- Scikit-learn
+
+- **Python**
+- **SUMO (Simulation of Urban Mobility)**
+- **TraCI API** (for simulation control)
+- **DEAP** (Genetic Algorithm)
+- **Scikit-learn** (Machine Learning)
+- **NumPy & Pandas** (Data Processing)
+
+---
+
+## 🧠 Methodology
+
+### 1️⃣ Traffic Simulation
+- Built a roundabout network using SUMO
+- Defined vehicle flows and routes
+- Simulated traffic under realistic conditions
+
+---
+
+### 2️⃣ Genetic Algorithm Calibration
+- Used **DEAP framework**
+- Optimized Wiedemann-99 (W99) parameters:
+  - `cc0` to `cc9`
+- Objective: Maximize simulation accuracy and realistic traffic behavior
+
+---
+
+### 3️⃣ Sensitivity Analysis
+- Applied **Linear Regression**
+- Identified parameters with highest impact on traffic flow
+- Standardized features using `StandardScaler`
+
+---
+
+### 4️⃣ Capacity Estimation
+- Calculated:
+  - Simulated capacity (from SUMO)
+  - IRC-based theoretical capacity
+- Compared both to evaluate model performance
+
+---
 
 ## 📊 Key Features
-- Automated traffic simulation
-- GA-based parameter optimization
-- Regression-based sensitivity analysis
-- Realistic roundabout modeling
+
+- 🚀 Automated large-scale traffic simulations using TraCI  
+- 🧬 Genetic Algorithm-based parameter optimization  
+- 📉 Regression-based sensitivity analysis  
+- 🔁 Realistic roundabout traffic modeling  
+- 📊 Data-driven evaluation of traffic performance  
+
+---
 
 ## 📈 Results
-- Optimized W99 parameters improved simulation accuracy
-- Identified high-impact parameters affecting traffic flow
 
-## 🚀 How to Run
+- ✅ Optimized W99 parameters significantly improved simulation accuracy  
+- ✅ Identified high-impact parameters affecting traffic flow  
+- ✅ Achieved realistic modeling of roundabout capacity  
+- ✅ Enabled better understanding of traffic dynamics  
 
-1. Install SUMO
-2. Set SUMO_HOME environment variable
-3. Install dependencies:
+---
+
+## 📁 Project Structure
