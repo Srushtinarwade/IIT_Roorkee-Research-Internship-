@@ -121,4 +121,3 @@ IIT_Roorkee-Research-Internship/
 
 ---
 
-## 📁 Project Structure
