@@ -15,6 +15,40 @@ Urban traffic congestion is a major challenge, especially at intersections like 
 - Estimate roundabout capacity using standard IRC formulas
 
 ---
+## 📁 Repository Structure
+
+```
+IIT_Roorkee-Research-Internship/
+│
+├── src/                          # 🔧 Source code (main logic)
+│   ├── ga_calibration.py
+│   ├── capacity_analysis.py
+│   ├── traci_simulation.py
+│
+├── data/                         # 📥 Input files (SUMO configs)
+│   ├── thisone.net.xml
+│   ├── thisone.rou.xml
+│   ├── temp.rou.xml
+│   ├── thisone.sumocfg
+│   ├── thisone.netecfg
+│   ├── ssam_input.trj
+│
+├── results/                      # 📊 Output results
+│   ├── Best_parameters_Values.txt
+│   ├── linear_sensitivity_results.csv
+│   ├── linear_high_impact_parameters.csv
+│
+├── images/                       # 🖼️ Visuals (for README)
+│   ├── roundabout.png
+│   ├── simulation1.png
+│   ├── simulation2.png
+│   ├── ErrorVsGen.png
+│
+├── README.md
+├── requirements.txt
+├── .gitignore
+└── LICENSE (optional)
+```
 
 ## 🎯 Objectives
 
